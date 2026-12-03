@@ -1,2 +1,9 @@
+<<<<<<< HEAD
 Files to be ignored by git
+=======
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+>>>>>>> 975e98d (Add .gitignore)
 .csv
