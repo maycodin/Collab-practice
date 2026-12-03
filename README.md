@@ -1,2 +1,2 @@
 # Collab-practice
-Cola
+Collaboration practice
