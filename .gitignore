@@ -7,3 +7,5 @@ Files to be ignored by git
 .Ruserdata
 >>>>>>> 975e98d (Add .gitignore)
 .csv
+dataA.csv
+dataB.csv
